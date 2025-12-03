@@ -26,11 +26,11 @@ public class Main {
         for (int i = 0; i < numbers.length; i++) {
             List<Integer> time = results[i].get();
 
-            int millisecondi = time.get(time.size() - 1);
+            int nano = time.get(time.size() - 1);
             List<Integer> factors = time.subList(0, time.size() - 1);
 
             System.out.println("Fattori di " + numbers[i] + ": " + factors);
-            System.out.println("Tempo di esecuzione: " + millisecondi +"tempo in millisecondi\n ");
+            System.out.println("Tempo di esecuzione: " + nano +"tempo in nano\n ");
         }
 
         executor.shutdown();
